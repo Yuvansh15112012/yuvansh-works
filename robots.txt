@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# Add your sitemap URL after your domain is configured.
+Sitemap: https://yuvansh15112012.github.io/yuvansh-works/sitemap.xml
